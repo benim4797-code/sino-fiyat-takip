@@ -889,10 +889,14 @@
    [
     "2026-12-25 12:40",
     1999.0
+   ],
+   [
+    "2026-12-25 21:01",
+    1999.0
    ]
   ],
   "son_fiyat": 1999.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 1999.0
  },
  "https://www.karaca.com/urun/karaca-home-uniq-100-pamuk-cift-kisilik-saten-nevresim-takimi-terracota": {
@@ -1689,10 +1693,14 @@
    [
     "2026-12-25 12:40",
     2999.0
+   ],
+   [
+    "2026-12-25 21:01",
+    2999.0
    ]
   ],
   "son_fiyat": 2999.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 2519.1
  },
  "https://www.karaca.com/urun/karaca-stream-bone-saturn-53-parca-12-kisilik-yemek-takimi-platin": {
@@ -2489,10 +2497,14 @@
    [
     "2026-12-25 12:40",
     24999.0
+   ],
+   [
+    "2026-12-25 21:01",
+    24999.0
    ]
   ],
   "son_fiyat": 24999.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 19999.0
  },
  "https://www.dyson.com.tr/v12-detect-slim-absolute-kablosuz-supurge": {
@@ -3281,10 +3293,14 @@
    [
     "2026-12-25 12:40",
     35999.0
+   ],
+   [
+    "2026-12-25 21:01",
+    35999.0
    ]
   ],
   "son_fiyat": 35999.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 34999.0
  },
  "https://www.dyson.com.tr/v16-piston-animal-mat-siyah-bakir": {
@@ -4077,10 +4093,14 @@
    [
     "2026-12-25 12:40",
     47999.0
+   ],
+   [
+    "2026-12-25 21:01",
+    47999.0
    ]
   ],
   "son_fiyat": 47999.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 43999.0
  },
  "https://www.gallerycrystal.com.tr/neoflam-perfect-seal-8-parca-cam-saklama-kabi-bej-9176": {
@@ -4877,10 +4897,14 @@
    [
     "2026-12-25 12:40",
     4860.0
+   ],
+   [
+    "2026-12-25 21:01",
+    4860.0
    ]
   ],
   "son_fiyat": 4860.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 3552.0
  },
  "https://amzn.eu/d/06nq3ZlF": {
@@ -5038,7 +5062,7 @@
   "son_fiyat": 15.0,
   "son_kontrol": "2026-12-25 03:56",
   "en_dusuk": 5.0,
-  "son_hata": "2026-12-25 12:40 - HTTP 503"
+  "son_hata": "2026-12-25 21:01 - fiyat okunamadi"
  },
  "https://amzn.eu/d/0cfl0qY8": {
   "ad": "Normal ütü",
@@ -5191,7 +5215,7 @@
   "son_fiyat": 84.88,
   "son_kontrol": "2026-12-25 03:56",
   "en_dusuk": 5.0,
-  "son_hata": "2026-12-25 12:40 - HTTP 503"
+  "son_hata": "2026-12-25 21:01 - fiyat okunamadi"
  },
  "https://www.karaca.com/urun/karaca-home-hilary-cicek-nakisli-cift-kisilik-pike-yatak-ortusu-takimi-pudra": {
   "ad": "Pike",
@@ -5915,16 +5939,20 @@
    [
     "2026-12-25 12:40",
     1999.0
+   ],
+   [
+    "2026-12-25 21:01",
+    1999.0
    ]
   ],
   "son_fiyat": 1999.0,
-  "son_kontrol": "2026-12-25 12:40",
+  "son_kontrol": "2026-12-25 21:01",
   "en_dusuk": 1999.0
  },
  "https://ty.gl/agnek9vhzyp2c": {
   "ad": "Kettle",
   "gecmis": [],
-  "son_hata": "2026-12-25 12:40 - fiyat okunamadi"
+  "son_hata": "2026-12-25 21:01 - fiyat okunamadi"
  },
  "https://www.mediamarkt.com.tr/tr/product/_dyson-v12-detect-slim-absolute-kablosuz-sarjli-dikey-supurge-1255404.html?ref=akakce&v=1.28.3": {
   "ad": "Daysın media",
@@ -6106,16 +6134,16 @@
   "son_kontrol": "2026-12-19 05:58",
   "en_dusuk": 27899.0,
   "hedef_bildirildi": false,
-  "son_hata": "2026-12-25 12:40 - HTTP 403"
+  "son_hata": "2026-12-25 21:01 - HTTP 403"
  },
  "https://ty.gl/qwc8erxhjzldo": {
   "ad": "Yemek takımı",
   "gecmis": [],
-  "son_hata": "2026-12-25 12:40 - fiyat okunamadi"
+  "son_hata": "2026-12-25 21:01 - fiyat okunamadi"
  },
  "https://ty.gl/at21hxwc3z8og": {
   "ad": "6 kişilik aryıldız aria",
   "gecmis": [],
-  "son_hata": "2026-12-25 12:40 - fiyat okunamadi"
+  "son_hata": "2026-12-25 21:01 - fiyat okunamadi"
  }
 }
